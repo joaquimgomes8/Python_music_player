@@ -1,0 +1,3 @@
+# Dependências do projeto (versões não travadas — gere as exatas no seu ambiente com: pip freeze > requirements.txt)
+customtkinter
+keyboard
