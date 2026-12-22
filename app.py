@@ -10,6 +10,7 @@ class MusicController(ctk.CTk):
     def __init__(self):
         super().__init__()
 
+        self.attributes("-topmost", True)
         self.title("Controle de Música 🎵")
         self.geometry("420x220")
         self.resizable(False, False)
